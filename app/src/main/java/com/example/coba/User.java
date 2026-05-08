@@ -1,72 +1,34 @@
 package com.example.coba;
 
-import android.util.Patterns;
-
 public class User {
-    private int id;
-    private String username;
-    private String email;
-    private String password;
+    private String nama_customer;
+    private String no_telp;
+    private String alamat;
 
-    // Constructor
-    public User() {
+    public String getName()
+    {
+        return nama_customer;
     }
 
-    // Getter dan Setter untuk ID
-    public int getId() {
-        return id;
+    public void setName(String name)
+    {
+        this.nama_customer = nama_customer;
     }
 
-    public void setId(int id) {
-        this.id = id;
+    public String getNo_telp() {
+        return no_telp;
     }
 
-    // Getter dan Setter untuk Username
-    public String getUsername() {
-        return username;
+    public void setNo_telp(String no_telp) {
+        this.no_telp = no_telp;
     }
 
-    public void setUsername(String username) {
-        if (username != null && !username.trim().isEmpty()) {
-            this.username = username;
-        } else {
-            throw new IllegalArgumentException("Username tidak boleh kosong");
-        }
+    public String getAlamat() {
+        return alamat;
     }
 
-    // Getter dan Setter untuk Email
-    public String getEmail() {
-        return email;
-    }
-
-    public void setEmail(String email) {
-        if (isValidEmail(email)) {
-            this.email = email;
-        } else {
-            throw new IllegalArgumentException("Email tidak valid");
-        }
-    }
-
-    // Getter dan Setter untuk Password
-    public String getPassword() {
-        return password;
-    }
-
-    public void setPassword(String password) {
-        this.password = password;
-    }
-
-    // Metode untuk validasi email
-    private boolean isValidEmail(String email) {
-        return email != null && Patterns.EMAIL_ADDRESS.matcher(email).matches();
-    }
-
-    @Override
-    public String toString() {
-        return "User{" +
-                "id=" + id +
-                ", username='" + username + '\'' +
-                ", email='" + email + '\'' +
-                '}';
+    public void setAlamat(String alamat) {
+        this.alamat = alamat;
     }
 }
+

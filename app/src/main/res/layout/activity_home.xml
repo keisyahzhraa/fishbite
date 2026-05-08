@@ -36,7 +36,7 @@
                         android:id="@+id/tvHelloCasie"
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:text="Hallo, Casie!"
+                        android:text=""
                         android:textSize="20sp"
                         android:fontFamily="@font/readex_boldd"
                         android:textColor="@color/ijo"

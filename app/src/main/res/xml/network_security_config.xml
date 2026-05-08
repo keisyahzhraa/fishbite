@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<network-security-config>
+    <!-- Konfigurasi domain -->
+    <domain-config cleartextTrafficPermitted="true">
+        <!-- Ganti IP 192.168.0.196 dengan 10.0.2.2 jika menggunakan emulator -->
+        <domain includeSubdomains="true">10.0.2.2</domain>
+    </domain-config>
+
+    <!-- Opsi tambahan: Izinkan cleartext untuk semua domain -->
+    <domain-config cleartextTrafficPermitted="true">
+        <domain includeSubdomains="true">localhost</domain>
+    </domain-config>
+</network-security-config>

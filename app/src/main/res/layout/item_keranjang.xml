@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+
+        <!-- Background Image placed at the bottom -->
+        <ImageButton
+            android:id="@+id/bgkeranjang"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@android:color/transparent"
+            android:src="@drawable/bg_keranjang"
+            android:layout_marginBottom="610dp"
+            android:contentDescription="bg keranjang"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintBottom_toBottomOf="parent"
+            tools:ignore="MissingConstraints"/>
+
+    <!-- Checkbox -->
+    <CheckBox
+        android:id="@+id/checkboxkeranjang"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="150dp"
+        android:layout_marginEnd="350dp"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+        <!-- Produk Image -->
+        <ImageView
+            android:id="@+id/imgviewlautproduk"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="150dp"
+            android:contentDescription="Ikan Nila"
+            android:layout_marginEnd="220dp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <!-- Minus Button -->
+        <ImageButton
+            android:id="@+id/icminus_keranjang"
+            app:srcCompat="@drawable/ic_minusproduk"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:background="@android:color/transparent"
+            android:contentDescription="Ikon kurangi produk"
+            app:layout_constraintTop_toTopOf="@id/texthargakeranjang"
+            android:layout_marginStart="245dp"
+            app:layout_constraintStart_toStartOf="parent" />
+
+        <!-- EditText for Quantity -->
+        <TextView
+            android:id="@+id/txtquantity"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:text="1"
+            android:textColor="@color/white"
+            android:textSize="16sp"
+            android:gravity="center"
+            android:inputType="number"
+            app:layout_constraintTop_toTopOf="@id/texthargakeranjang"
+            app:layout_constraintStart_toEndOf="@id/icminus_keranjang"
+            app:layout_constraintEnd_toStartOf="@id/icplus_keranjang"
+            android:layout_marginStart="8dp"
+            android:layout_marginEnd="3dp" />
+
+        <!-- Plus Button -->
+        <ImageButton
+            android:id="@+id/icplus_keranjang"
+            android:src="@drawable/ic_addproduk"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:background="@android:color/transparent"
+            android:contentDescription="Ikon tambah produk"
+            app:layout_constraintTop_toTopOf="@id/texthargakeranjang"
+            app:layout_constraintEnd_toEndOf="parent"
+            android:layout_marginEnd="40dp" />
+
+        <!-- Produk Text -->
+        <TextView
+            android:id="@+id/textproduk"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="128dp"
+            android:layout_marginTop="150dp"
+            android:fontFamily="@font/readexpro_medium"
+            android:text=""
+            android:textColor="@color/white"
+            android:textSize="16sp"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <!-- Alamat Text -->
+        <TextView
+            android:id="@+id/stokproduk"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="128dp"
+            android:layout_marginTop="0dp"
+            android:fontFamily="@font/readexpro_light"
+            android:text=""
+            android:textColor="@color/white"
+            android:textSize="10sp"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/textproduk" />
+
+        <!-- Harga Text -->
+        <TextView
+            android:id="@+id/texthargakeranjang"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="128dp"
+            android:layout_marginTop="0dp"
+            android:fontFamily="@font/readexpro_medium"
+            android:text=""
+            android:textColor="@color/white"
+            android:textSize="16sp"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/stokproduk" />
+
+        <!-- Delete Icon -->
+        <ImageButton
+            android:id="@+id/imgDelete"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:background="@android:color/transparent"
+            android:src="@drawable/ic_delete"
+            android:contentDescription="Ikon delete keranjang"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            android:layout_marginTop="134dp" />
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

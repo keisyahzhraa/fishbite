@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <!-- Produk 1 -->
+        <ImageButton
+            android:id="@+id/imgbuttontawarproduk"
+            android:layout_width="160dp"
+            android:layout_height="190dp"
+            android:layout_marginStart="20dp"
+            android:layout_marginTop="5dp"
+            android:background="@android:color/transparent"
+            android:contentDescription="bg produk"
+            android:scaleType="centerCrop"
+            android:src="@drawable/bg_produkkategori" />
+
+        <ImageView
+            android:id="@+id/imgviewtawarproduk"
+            android:layout_width="120dp"
+            android:layout_height="100dp"
+            android:layout_marginTop="-177dp"
+            android:layout_marginStart="40dp"
+            android:background="@android:color/transparent" />
+
+        <TextView
+            android:id="@+id/textnamaproduktawar"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="40dp"
+            android:layout_marginTop="-1dp"
+            android:textColor="@color/black"
+            android:fontFamily="@font/readexpro_medium"
+            />
+
+        <TextView
+            android:id="@+id/texthargaproduktawar"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="40dp"
+            android:layout_marginTop="-3dp"
+            android:fontFamily="@font/readexpro_light"
+            android:textSize="12sp" />
+
+        <TextView
+            android:id="@+id/txtstokkategoritawar"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="40dp"
+            android:fontFamily="@font/readexpro_light"
+            android:textSize="12sp" />
+
+        <!--&lt;!&ndash;        produk 2&ndash;&gt;-->
+        <!--        <ImageButton-->
+        <!--            android:id="@+id/imgbuttontawarproduk2"-->
+        <!--            android:layout_width="160dp"-->
+        <!--            android:layout_height="190dp"-->
+        <!--            android:layout_marginStart="200dp"-->
+        <!--            android:layout_marginTop="-175dp"-->
+        <!--            android:background="@android:color/transparent"-->
+        <!--            android:contentDescription="bg produk"-->
+        <!--            android:scaleType="centerCrop"-->
+        <!--            android:src="@drawable/bg_produkkategori" />-->
+
+        <!--        <ImageView-->
+        <!--            android:id="@+id/imgviewtawarproduk2"-->
+        <!--            android:layout_width="120dp"-->
+        <!--            android:layout_height="100dp"-->
+        <!--            android:layout_marginTop="-177dp"-->
+        <!--            android:layout_marginStart="220dp"-->
+        <!--            android:background="@android:color/transparent"-->
+        <!--            />-->
+
+        <!--        <TextView-->
+        <!--            android:id="@+id/textnamaproduktawar2"-->
+        <!--            android:layout_width="wrap_content"-->
+        <!--            android:layout_height="wrap_content"-->
+        <!--            android:layout_marginStart="220dp"-->
+        <!--            android:layout_marginTop="-1dp"-->
+        <!--            android:textColor="@color/black"-->
+        <!--            android:fontFamily="@font/readexpro_medium"-->
+        <!--            android:text="" />-->
+
+        <!--        <TextView-->
+        <!--            android:id="@+id/texthargaproduktawar2"-->
+        <!--            android:layout_width="wrap_content"-->
+        <!--            android:layout_height="wrap_content"-->
+        <!--            android:layout_marginStart="220dp"-->
+        <!--            android:layout_marginTop="-3dp"-->
+        <!--            android:fontFamily="@font/readexpro_light"-->
+        <!--            android:text=""-->
+        <!--            android:textSize="12sp" />-->
+
+        <!--        <TextView-->
+        <!--            android:id="@+id/txtstokkategoritawar2"-->
+        <!--            android:layout_width="wrap_content"-->
+        <!--            android:layout_height="wrap_content"-->
+        <!--            android:layout_marginStart="40dp"-->
+        <!--            android:fontFamily="@font/readexpro_light"-->
+        <!--            android:textSize="12sp" />-->
+        <!--&lt;!&ndash;        produk 2 selesai&ndash;&gt;-->
+
+    </LinearLayout>
+
+
+
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

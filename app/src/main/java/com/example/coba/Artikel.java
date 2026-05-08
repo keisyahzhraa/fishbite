@@ -1,106 +1,69 @@
 package com.example.coba;
 
-import static android.widget.Toast.makeText;
-
 import android.annotation.SuppressLint;
-import android.content.Intent;
 import android.os.Bundle;
-import android.view.MenuItem;
-import android.view.View;
-import android.widget.Button;
-import android.widget.ImageButton;
+import android.util.Log;
 import android.widget.Toast;
 
-import androidx.activity.EdgeToEdge;
-import androidx.annotation.NonNull;
 import androidx.appcompat.app.AppCompatActivity;
-import androidx.core.graphics.Insets;
-import androidx.core.view.ViewCompat;
-import androidx.core.view.WindowInsetsCompat;
+import androidx.recyclerview.widget.LinearLayoutManager;
+import androidx.recyclerview.widget.RecyclerView;
 
-import com.google.android.material.bottomnavigation.BottomNavigationView;
+import java.util.ArrayList;
+import java.util.List;
+
+import retrofit2.Call;
+import retrofit2.Callback;
+import retrofit2.Response;
 
 public class Artikel extends AppCompatActivity {
-    private ImageButton backbutton;
-    private Button lihatSelengkapnya1, lihatSelengkapnya2,lihatSelengkapnya3;
-    private BottomNavigationView bottomNavigationView1;
+    private RecyclerView recyclerView;
+    private ArtikelAdapter artikelAdapter;
+    private List<ArtikelModel> artikelList;  // Ganti dengan ArtikelModel
 
     @SuppressLint("MissingInflatedId")
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
-        EdgeToEdge.enable(this);
         setContentView(R.layout.activity_artikel);
 
-        backbutton = findViewById(R.id.backbutton);
-        lihatSelengkapnya1 = findViewById(R.id.lihatSelengkapnya1);
-        lihatSelengkapnya2 = findViewById(R.id.lihatSelengkapnya2);
-        lihatSelengkapnya3 = findViewById(R.id.lihatSelengkapnya3);
+        // Inisialisasi artikelList dengan array list
+        artikelList = new ArrayList<>();
 
-        backbutton.setOnClickListener(new View.OnClickListener(){
+        // Inisialisasi RecyclerView dan set layout manager
+        recyclerView = findViewById(R.id.recyclerViewArtikel);
+        recyclerView.setLayoutManager(new LinearLayoutManager(this));
+
+        // Inisialisasi Adapter dan set ke RecyclerView
+        artikelAdapter = new ArtikelAdapter(Artikel.this, artikelList); // Menambahkan context
+        recyclerView.setAdapter(artikelAdapter);
+
+        // Membuat API request untuk mengambil data artikel
+        APIService apiService = APIClient.getClient(Artikel.this).create(APIService.class);
+        apiService.getArtikel().enqueue(new Callback<List<ArtikelModel>>() {  // Pastikan menggunakan ArtikelModel
             @Override
-            public void onClick(View v) {
-                finish(); // Menutup activity ini dan kembali ke activity sebelumnya
-            }
-        });
-
-        // Set event listener untuk tombol "Lihat Selengkapnya" pertama
-        lihatSelengkapnya1.setOnClickListener(new View.OnClickListener() {
-            @Override
-            public void onClick(View v) {
-                // Aksi ketika tombol "Lihat selengkapnya" pertama ditekan
-                Intent intent = new Intent(Artikel.this, DetailArtikel.class);
-                intent.putExtra("newsId", 1); // Kirim ID berita pertama
-                intent.putExtra("IMAGE_RESOURCE", R.drawable.berita1); // Kirim gambar untuk berita pertama
-                startActivity(intent);
-            }
-        });
-
-        // Set event listener untuk tombol "Lihat Selengkapnya" kedua
-        lihatSelengkapnya2.setOnClickListener(new View.OnClickListener() {
-            @Override
-            public void onClick(View v) {
-                // Aksi ketika tombol "Lihat selengkapnya" kedua ditekan
-                Intent intent = new Intent(Artikel.this, DetailArtikel.class);
-                intent.putExtra("newsId", 2); // Kirim ID berita kedua
-                intent.putExtra("IMAGE_RESOURCE", R.drawable.berita2); // Kirim gambar untuk berita kedua
-                startActivity(intent);
-            }
-        });
-
-        // Set event listener untuk tombol "Lihat Selengkapnya" kedua
-        lihatSelengkapnya3.setOnClickListener(new View.OnClickListener() {
-            @Override
-            public void onClick(View v) {
-                // Aksi ketika tombol "Lihat selengkapnya" kedua ditekan
-                Intent intent = new Intent(Artikel.this, DetailArtikel.class);
-                intent.putExtra("newsId", 2); // Kirim ID berita kedua
-                intent.putExtra("IMAGE_RESOURCE", R.drawable.berita2); // Kirim gambar untuk berita kedua
-                startActivity(intent);
-            }
-        });
-
-        BottomNavigationView bottomNavigationView = findViewById(R.id.bottom_navigation);
-
-        bottomNavigationView.setOnNavigationItemSelectedListener(new BottomNavigationView.OnNavigationItemSelectedListener() {
-            @Override
-            public boolean onNavigationItemSelected(@NonNull MenuItem item) {
-                if (item.getItemId() == R.id.nav_home) {
-                    Intent homeIntent = new Intent(Artikel.this, Home.class);
-//                    bottomNavigationView.setSelectedItemId(R.id.menu_store);
-                    return true;
-                } else if (item.getItemId() == R.id.nav_artikel) {
-                    Intent intent = new Intent(Artikel.this, Artikel.class);
-                    startActivity(intent);
-                    return true;
-                } else if (item.getItemId() == R.id.nav_profil) {
-                    Intent intent = new Intent(Artikel.this, Profile.class);
-                    startActivity(intent);
-//                    bottomNavigationView.setSelectedItemId(R.id.menu_profile);
-                    return true;
+            public void onResponse(Call<List<ArtikelModel>> call, Response<List<ArtikelModel>> response) {
+                if (response.isSuccessful()) {
+                    if (response.body() != null) {
+                        artikelList.clear();
+                        artikelList.addAll(response.body());
+                        artikelAdapter.notifyDataSetChanged();
+                        Log.d("Artikel", "Berhasil mengambil data artikel.");
+                    } else {
+                        Log.d("Artikel", "Data artikel kosong.");
+                        Toast.makeText(Artikel.this, "Tidak ada data artikel.", Toast.LENGTH_SHORT).show();
+                    }
                 } else {
-                    return false;
+                    Log.d("Artikel", "Response gagal dengan kode: " + response.code());
+                    Toast.makeText(Artikel.this, "Gagal mengambil data artikel. Kode respons: " + response.code(), Toast.LENGTH_SHORT).show();
                 }
+            }
+
+
+            @Override
+            public void onFailure(Call<List<ArtikelModel>> call, Throwable t) {
+                Log.d("Artikel", "Gagal mengambil data artikel: " + t.getMessage());
+                Toast.makeText(Artikel.this, "Gagal mengambil data artikel", Toast.LENGTH_SHORT).show();
             }
         });
     }

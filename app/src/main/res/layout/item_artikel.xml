@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+
+        <ImageView
+            android:id="@+id/bgartikel"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:src="@drawable/bg_artikel1"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"/>
+
+        <ImageView
+            android:id="@+id/bgimgartikel"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="30dp"
+            android:src="@drawable/bg_artikel2"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <ImageView
+            android:id="@+id/bgimgartikel2"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:src="@drawable/bg_artikel2"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/bgimgartikel" />
+
+        <ImageView
+            android:id="@+id/bgimgartikel3"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:src="@drawable/bg_artikel2"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/bgimgartikel2" />
+
+        <ImageView
+            android:id="@+id/imgartikel1"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="10dp"
+            android:layout_marginTop="10dp"
+            android:src="@drawable/artikel1"
+            app:layout_constraintStart_toStartOf="@+id/bgimgartikel"
+            app:layout_constraintTop_toTopOf="@+id/bgimgartikel" />
+
+        <TextView
+            android:id="@+id/txtartikel1"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="8dp"
+            android:layout_marginTop="10dp"
+            android:fontFamily="@font/readexpro_medium"
+            android:text=""
+            android:textColor="@color/ijo"
+            android:textSize="10sp"
+            app:layout_constraintStart_toEndOf="@+id/imgartikel1"
+            app:layout_constraintTop_toTopOf="@+id/bgimgartikel" />
+
+        <Button
+            android:id="@+id/lihatSelengkapnya1"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:backgroundTint="@color/yellow"
+            android:fontFamily="@font/readex_boldd"
+            android:text="lihat Selengkapnya"
+            android:layout_marginEnd="10dp"
+            android:textSize="8sp"
+            app:layout_constraintEnd_toEndOf="@+id/bgimgartikel"
+            app:layout_constraintTop_toBottomOf="@+id/txtartikel1" />
+
+        <ImageView
+            android:id="@+id/imgartikel2"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="10dp"
+            android:layout_marginTop="10dp"
+            android:src="@drawable/artikel2"
+            app:layout_constraintStart_toStartOf="@+id/bgimgartikel2"
+            app:layout_constraintTop_toTopOf="@+id/bgimgartikel2" />
+
+        <TextView
+            android:id="@+id/txtartikel2"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="8dp"
+            android:layout_marginTop="10dp"
+            android:fontFamily="@font/readexpro_medium"
+            android:text=""
+            android:textColor="@color/ijo"
+            android:textSize="10sp"
+            app:layout_constraintStart_toEndOf="@+id/imgartikel2"
+            app:layout_constraintTop_toTopOf="@+id/bgimgartikel2" />
+
+        <Button
+            android:id="@+id/lihatSelengkapnya2"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="10dp"
+            android:backgroundTint="@color/yellow"
+            android:fontFamily="@font/readex_boldd"
+            android:text="lihat Selengkapnya"
+            android:textSize="8sp"
+            app:layout_constraintEnd_toEndOf="@+id/bgimgartikel2"
+            app:layout_constraintTop_toBottomOf="@+id/txtartikel2" />
+
+        <ImageView
+            android:id="@+id/imgartikel3"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="10dp"
+            android:layout_marginTop="10dp"
+            android:src="@drawable/artikel3"
+            app:layout_constraintStart_toStartOf="@+id/bgimgartikel3"
+            app:layout_constraintTop_toTopOf="@+id/bgimgartikel3" />
+
+        <TextView
+            android:id="@+id/txtartikel3"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="8dp"
+            android:layout_marginTop="10dp"
+            android:fontFamily="@font/readexpro_medium"
+            android:text=""
+            android:textColor="@color/ijo"
+            android:textSize="10sp"
+            app:layout_constraintStart_toEndOf="@+id/imgartikel3"
+            app:layout_constraintTop_toTopOf="@+id/bgimgartikel3" />
+
+        <Button
+            android:id="@+id/lihatSelengkapnya3"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:backgroundTint="@color/yellow"
+            android:fontFamily="@font/readex_boldd"
+            android:text="lihat Selengkapnya"
+            android:textSize="8sp"
+            android:layout_marginEnd="10dp"
+            app:layout_constraintEnd_toEndOf="@+id/bgimgartikel3"
+            app:layout_constraintTop_toBottomOf="@+id/txtartikel3" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

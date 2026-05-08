@@ -48,35 +48,24 @@
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintTop_toTopOf="parent" />
 
-    <ImageView
-        android:id="@+id/imglocation"
-        android:layout_width="40dp"
-        android:layout_height="40dp"
-        android:src="@drawable/location"
-        android:layout_marginTop="250dp"
-        android:layout_marginRight="300dp"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintTop_toTopOf="parent"/>
-
     <TextView
-        android:id="@+id/txtlocation"
+        android:id="@+id/stokikan"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:text="Jakarta Timur"
+        android:text=""
         android:textSize="15sp"
         android:fontFamily="@font/readexpro_medium"
         android:layout_marginTop="260dp"
-        android:layout_marginRight="170dp"
+        android:layout_marginRight="250dp"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintTop_toTopOf="parent" />
 
     <TextView
-        android:id="@+id/textView7"
+        android:id="@+id/hargaproduk"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:text="Rp 50.000/Kg"
+        android:text=""
         android:fontFamily="@font/readexpro_medium"
         android:textColor="@color/ijo"
         android:layout_marginTop="260dp"
@@ -101,7 +90,7 @@
         android:textSize="20dp"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:text="Ikan Gurame Fresh Frozen"
+        android:text=""
         android:layout_marginTop="300dp"
         android:layout_marginEnd="50dp"
         app:layout_constraintStart_toStartOf="parent"
@@ -112,7 +101,7 @@
         android:id="@+id/txtdeskripsidetailproduk"
         android:layout_width="0dp"
         android:layout_height="500dp"
-        android:text="Gurame adalah ikan air tawar berkualitas tinggi yang ditangkap langsung oleh petani lokal dari perairan bersih di pedesaan. Ikan ini dikenal akan dagingnya yang lembut dan lezat, dengan tekstur yang cocok untuk berbagai hidangan khas Indonesia\n\nKONDISI DAN SPESIFIKASI\n1. Gurame fresh frozen, siap dimasak\n2. Ukuran/Berat: 1 kg utuh per ekor\n3. Sudah bersih dari sisik dan isi perut, siap diolah\n\nREKOMENDASI PENGGUNAAN\nCocok untuk berbagai masakan, seperti kuliner Chinese dan Sunda. Dapat digunakan untuk menu gurame bakar, gurame goreng, gurame terbang, dll\n\nTIPS PENYIMPANAN DAN PENYAJIAN\n1. Simpan di freezer (-18°C) untuk mempertahankan kualitas.\n2. Cairkan terlebih dahulu sebelum diolah, kemudian bersihkan kembali dengan air mengalir."
+        android:text=""
         app:layout_constraintStart_toStartOf="@id/bgdetailproduk"
         app:layout_constraintEnd_toEndOf="@id/bgdetailproduk"
         app:layout_constraintTop_toTopOf="@id/bgdetailproduk"

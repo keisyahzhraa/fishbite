@@ -3,4 +3,12 @@
     <string name="bibit_ikan_description">Gambar bibit ikan</string>
     <string name="ikan_tawarku">Gambar ikan tawar</string>
     <string name="scroll_kategori">Scrollable content area</string>
+
+    <string-array name="metode_pembayaran_options">
+        <item>BCA</item>
+        <item>Mandiri</item>
+        <item>BNI</item>
+        <item>BRI</item>
+    </string-array>
+
 </resources>
